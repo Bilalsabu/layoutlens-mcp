@@ -1,0 +1,9 @@
+node_modules/
+dist/
+coverage/
+reports/
+reports-clean/
+.env
+*.log
+.DS_Store
+Thumbs.db
